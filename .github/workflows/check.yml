@@ -1,0 +1,30 @@
+name: Check
+
+# Runs on every pull request: installs the LobeHub CLI from
+# scripts/lobehub-cli/package-lock.json exactly as follow-live-server.yml does,
+# and starts it, so an update to it is tested before it merges.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lobehub-cli:
+    name: Install and start the LobeHub CLI
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the LobeHub CLI from its lockfile
+        run: |
+          mkdir -p "$RUNNER_TEMP/lobehub"
+          cp scripts/lobehub-cli/package.json scripts/lobehub-cli/package-lock.json "$RUNNER_TEMP/lobehub/"
+          cd "$RUNNER_TEMP/lobehub"
+          npm ci --ignore-scripts --no-audit --no-fund
+          node_modules/.bin/lhm --version
+          node_modules/.bin/lhm --help
