@@ -126,6 +126,10 @@
                       }
                     }
                   ]
+                },
+                "encrypted_content": {
+                  "description": "On an `assistant` message, the `encrypted_content` returned with that turn, sent back unchanged to continue from its reasoning (see `thinking_display`).",
+                  "type": "string"
                 }
               },
               "additionalProperties": false
@@ -215,6 +219,14 @@
             "description": "Maximum tokens reserved for model reasoning on models that advertise this parameter.",
             "minimum": 1,
             "type": "integer"
+          },
+          "thinking_display": {
+            "description": "How reasoning is returned while thinking is on, on models that advertise this parameter. `full` returns the reasoning in `reasoning_content`. `summarized` returns a summary of it in `reasoning_content` and the complete reasoning, encrypted, in `encrypted_content`. To continue from earlier reasoning, send each assistant message back with its `encrypted_content` unchanged and keep `summarized` on.",
+            "enum": [
+              "full",
+              "summarized"
+            ],
+            "type": "string"
           },
           "disable_formatting": {
             "description": "Return the answer without EmpirioLabs formatting, such as the Sources list that web search adds, on models that list this parameter. Each model's docs page says what it changes.",
