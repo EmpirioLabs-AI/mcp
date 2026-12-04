@@ -33,7 +33,7 @@ Add the server to `cline_mcp_settings.json` (open it from the MCP Servers panel,
 
 Replace `sk-empiriolabs-your_key_here` with the key. Reload the MCP servers list; the tools appear under `empiriolabs`.
 
-## Cursor, Windsurf, Gemini CLI
+## Grok Build, Devin Desktop, Gemini CLI
 
 ```json
 {
@@ -47,6 +47,8 @@ Replace `sk-empiriolabs-your_key_here` with the key. Reload the MCP servers list
   }
 }
 ```
+
+Grok Build (formerly Cursor) reads this from `~/.cursor/mcp.json`, or `.cursor/mcp.json` in a project. Devin Desktop (formerly Windsurf) reads it from `~/.config/devin/mcp_config.json`, or `.devin/mcp_config.json` in a project. Gemini CLI reads it from `~/.gemini/settings.json` with `httpUrl` in place of `url`.
 
 ## VS Code (`.vscode/mcp.json`)
 

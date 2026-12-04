@@ -40,7 +40,7 @@ Run `/mcp` inside Claude Code to complete the sign-in the first time. The reposi
 
 You can also add the server yourself: open **Settings**, then **Plugins**, and turn on **Developer mode**. Then, on the **Plugins** page, choose **Add plugin**, then **Create app**, and enter `https://mcp.empiriolabs.ai/mcp` as the server URL with **OAuth** authentication. The server also provides the `search` and `fetch` tools ChatGPT uses for connectors, so it works in chat and in deep research.
 
-### Cursor, VS Code, Windsurf, Cline and other editors
+### Grok Build, VS Code, Devin Desktop, Cline and other editors
 
 Remote servers are configured with a URL. Sign in through OAuth when the editor prompts, or add an API key header:
 
@@ -57,7 +57,7 @@ Remote servers are configured with a URL. Sign in through OAuth when the editor 
 }
 ```
 
-VS Code reads the same shape from `.vscode/mcp.json` with a `servers` key and `"type": "http"`. Codex CLI: `codex mcp add empiriolabs --url https://mcp.empiriolabs.ai/mcp`. Gemini CLI and Windsurf accept the JSON block above in their MCP settings. Cline: see [llms-install.md](llms-install.md).
+Grok Build (formerly Cursor) reads it from `~/.cursor/mcp.json`, and Devin Desktop (formerly Windsurf) from `~/.config/devin/mcp_config.json`. VS Code reads the same shape from `.vscode/mcp.json` with a `servers` key and `"type": "http"`. Gemini CLI reads it from `~/.gemini/settings.json` with `httpUrl` in place of `url`. Codex CLI: `codex mcp add empiriolabs --url https://mcp.empiriolabs.ai/mcp`. Cline: see [llms-install.md](llms-install.md).
 
 ### GitHub Copilot CLI
 
