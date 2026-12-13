@@ -43,6 +43,7 @@ OTHER_HOSTS = {
 # whole host: anyone can publish a chatgpt.com share link or GPT.
 OWN_APP_LISTINGS = {
     "https://chatgpt.com/plugins/plugin_asdk_app_6abd51b0891c81918954286cdd388fa3",
+    "https://claude.ai/plugins/id/ec9944f8-0709-46a3-905b-edee7221a95d%40anthropic-plugin-directory",
 }
 # Reserved for documentation (RFC 2606): tool descriptions use them in examples
 # ("https://example.com/photo.png"), and nobody can register them, so a link to
