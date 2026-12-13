@@ -45,6 +45,10 @@ OWN_APP_LISTINGS = {
     "https://chatgpt.com/plugins/plugin_asdk_app_6abd51b0891c81918954286cdd388fa3",
     "https://claude.ai/plugins/id/ec9944f8-0709-46a3-905b-edee7221a95d%40anthropic-plugin-directory",
 }
+# Exact one-click install URLs with fixed query parameters pointing only at our MCP server.
+OWN_APP_INSTALL_URLS = {
+    "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=EmpirioLabs+AI&connectorUrl=https%3A%2F%2Fmcp.empiriolabs.ai%2Fmcp",
+}
 # Reserved for documentation (RFC 2606): tool descriptions use them in examples
 # ("https://example.com/photo.png"), and nobody can register them, so a link to
 # one can never lead anywhere real.
@@ -63,6 +67,9 @@ def foreign_link(link: str) -> bool:
         return False
     if parts.scheme != "https":
         return True
+    cleaned = link.rstrip(".,;:!?\\")
+    if cleaned in OWN_APP_INSTALL_URLS:
+        return False
     if f"https://{host}{parts.path}" in OWN_APP_LISTINGS and not parts.query and not parts.fragment:
         return False
     if host == OWN_DOMAIN or host.endswith("." + OWN_DOMAIN) or host in OTHER_HOSTS:
