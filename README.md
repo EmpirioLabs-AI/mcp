@@ -10,7 +10,7 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server for [Emp
 |---|---|
 | Server URL | `https://mcp.empiriolabs.ai/mcp` (Streamable HTTP) |
 | Authentication | OAuth 2.1 (sign in with your EmpirioLabs account) or an EmpirioLabs API key as a bearer token |
-| Registry name | `ai.empiriolabs/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io), version 1.3.0 |
+| Registry name | `ai.empiriolabs/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io), version 1.3.1 |
 | Documentation | https://docs.empiriolabs.ai/mcp |
 | Support | support@empiriolabs.ai |
 

@@ -68,4 +68,4 @@ The connector uses OAuth 2.0. When you create a connection, sign in with your Em
 
 **Who do I contact for support?** support@empiriolabs.ai
 
-Server version 1.3.0.
+Server version 1.3.1.
