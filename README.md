@@ -10,7 +10,7 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server for [Emp
 |---|---|
 | Server URL | `https://mcp.empiriolabs.ai/mcp` (Streamable HTTP) |
 | Authentication | OAuth 2.1 (sign in with your EmpirioLabs account) or an EmpirioLabs API key as a bearer token |
-| Registry name | `ai.empiriolabs/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io), version 1.2.0 |
+| Registry name | `ai.empiriolabs/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io), version 1.3.0 |
 | Documentation | https://docs.empiriolabs.ai/mcp |
 | Support | support@empiriolabs.ai |
 
@@ -20,17 +20,20 @@ Every model and feature EmpirioLabs adds is available here as it launches, at th
 
 ### Claude (web, desktop, mobile)
 
-1. Open **Settings**, then **Connectors**, and choose **Add custom connector**.
-2. Enter `https://mcp.empiriolabs.ai/mcp` as the URL. Leave the OAuth client fields empty.
-3. Click **Connect**, sign in to EmpirioLabs, review the request, and choose **Allow access**.
+1. Open [EmpirioLabs AI](https://claude.ai/plugins/id/ec9944f8-0709-46a3-905b-edee7221a95d%40anthropic-plugin-directory) in the Claude plugin directory and install it for Claude (web, desktop, mobile), Cowork, or Claude Code (or run `/plugin` in Claude Code and search for `empiriolabs-ai`).
+2. Sign in to EmpirioLabs, review the request, and choose **Allow access**.
 
-Claude Code:
+For every toolset (including media generation, batch jobs, GPU Cloud, and hosted agents), add `https://mcp.empiriolabs.ai/mcp` directly as a custom connector: open **Settings**, then **Connectors**, choose **Add custom connector**, enter `https://mcp.empiriolabs.ai/mcp` with the OAuth client fields left empty, and click **Connect**.
+
+Claude Code (full server):
 
 ```bash
 claude mcp add --transport http empiriolabs https://mcp.empiriolabs.ai/mcp
 ```
 
-Run `/mcp` inside Claude Code to complete the sign-in the first time. The repository is also a Claude Code plugin (`.claude-plugin/plugin.json`), so it can be installed from a plugin marketplace.
+Run `/mcp` inside Claude Code to complete the sign-in the first time.
+
+The repository root is also a Claude Code plugin (`.claude-plugin/plugin.json`) with every toolset, so it can be installed from a plugin marketplace.
 
 ### ChatGPT
 

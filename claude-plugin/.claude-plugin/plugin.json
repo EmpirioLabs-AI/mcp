@@ -1,8 +1,8 @@
 {
   "name": "empiriolabs-ai",
   "displayName": "EmpirioLabs AI",
-  "version": "1.2.0",
-  "description": "Run AI models and web search and research with citations from Claude through the EmpirioLabs AI remote MCP server.",
+  "version": "1.3.0",
+  "description": "Run document OCR and PDF to Markdown, recording transcription, web search and cited research, embeddings and reranking, calibrated decisions, AI text detection and live model catalog discovery from Claude through the EmpirioLabs AI remote MCP server.",
   "author": {
     "name": "EmpirioLabs AI",
     "email": "support@empiriolabs.ai",
@@ -12,13 +12,20 @@
   "documentationUrl": "https://docs.empiriolabs.ai/mcp",
   "repository": "https://github.com/EmpirioLabs-AI/mcp",
   "license": "Proprietary",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://empiriolabs.ai/privacy-policy",
   "termsOfServiceUrl": "https://empiriolabs.ai/terms-of-service",
   "supportUrl": "https://docs.empiriolabs.ai/support",
   "keywords": [
     "mcp",
-    "ai-models",
-    "web-search"
+    "ocr",
+    "pdf-to-markdown",
+    "transcription",
+    "web-search",
+    "research",
+    "embeddings",
+    "reranking",
+    "decisions",
+    "ai-models"
   ]
 }
