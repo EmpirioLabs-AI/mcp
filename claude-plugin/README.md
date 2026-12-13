@@ -1,6 +1,6 @@
 # EmpirioLabs AI for Claude
 
-Run document and PDF OCR to Markdown, recording transcription and subtitles, visual screenshot and chart analysis, web search and cited research, semantic search, embeddings and reranking, calibrated decisions, AI detector and AI text detection and live AI model catalog discovery from Claude through the EmpirioLabs AI remote MCP server.
+Run document and PDF OCR to Markdown (LightOnOCR), transcribe meetings and podcasts with recording transcription and subtitles (Deepgram Nova 3, Whisper), visual screenshot and chart analysis, web search and cited research (Exa, Tavily, Perplexity, Linkup), semantic search, embeddings and reranking, calibrated decisions, AI detector and AI text detection (GPTZero) and live AI model catalog from Claude through the EmpirioLabs AI remote MCP server.
 
 ## Example prompts
 

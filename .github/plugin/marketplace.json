@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Run AI models, image, video and speech generation, web search, batch jobs, GPU Cloud and hosted agents as tools with your EmpirioLabs AI account.",
-    "version": "1.3.3"
+    "version": "1.3.4"
   },
   "plugins": [
     {
       "name": "empiriolabs-ai",
       "description": "Run AI models, image, video and speech generation, web search, batch jobs, GPU Cloud and hosted agents as tools with your EmpirioLabs AI account.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "source": "./"
     }
   ]

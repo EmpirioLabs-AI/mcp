@@ -1,7 +1,7 @@
 {
   "name": "empiriolabs-ai",
   "displayName": "EmpirioLabs AI",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Run AI models, image, video and speech generation, web search and research with citations, batch jobs, GPU Cloud and hosted agents from Claude through the EmpirioLabs AI remote MCP server.",
   "author": {
     "name": "EmpirioLabs AI",

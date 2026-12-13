@@ -9,9 +9,9 @@ Use EmpirioLabs AI search tools to ground answers in current public sources with
 
 ## Choosing the right tool
 
-- `web_search`: start here for ranked live web results and snippets for fact checking or discovery.
-- `web_answer`: start here for a fast single-turn grounded answer with source URLs.
-- `web_research`: use when the user explicitly requests a longer multi-step deep research report. Poll `get_job` if it returns a `job_id`.
+- `web_search`: start here for ranked live web results and snippets (`exa-search`, `tavily-search`, `perplexity-search`, or `linkup-standard` by default).
+- `web_answer`: start here for a fast single-turn grounded answer with source URLs (`exa-answer`).
+- `web_research`: use when the user explicitly requests a longer multi-step deep research report (`tavily-research`). Poll `get_job` if it returns a `job_id`.
 
 ## Output rules
 
