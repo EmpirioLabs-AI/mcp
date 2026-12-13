@@ -6,8 +6,8 @@ Run document OCR and PDF to Markdown, recording transcription, web search and ci
 
 Try any of these prompts right after connecting:
 
-1. **Document OCR (PDF to Markdown):** "Use EmpirioLabs to read https://example.com/quarterly-report.pdf and return clean Markdown preserving every table and heading."
-2. **Recording transcription:** "Transcribe https://example.com/team-sync.mp3 with EmpirioLabs and summarize the key decisions and action items."
+1. **Document OCR (PDF to Markdown):** "Use EmpirioLabs to read this quarterly report PDF and return clean Markdown preserving every table and heading."
+2. **Recording transcription:** "Transcribe this team sync recording with EmpirioLabs and summarize the key decisions and action items."
 3. **Web research with citations:** "Use EmpirioLabs web research to summarize the latest Model Context Protocol specification updates and include every source URL."
 4. **Semantic reranking:** "Use EmpirioLabs rerank to sort these five documentation excerpts by relevance to OAuth PKCE token refresh and explain the top match."
 5. **Model catalog and pricing:** "List the EmpirioLabs models available for document OCR and compare their per-page pricing and context limits."
@@ -31,7 +31,7 @@ The plugin connects over HTTPS to the EmpirioLabs AI remote MCP server at `https
 
 ## Data and privacy
 
-This plugin contains no local scripts, hooks, or shell commands. When you invoke a tool, Claude sends only that tool's inputs over HTTPS to `https://mcp.empiriolabs.ai/mcp/no-media` with your OAuth token. Read-only catalog, status, job, and usage tools use no credits; model and search tools use your EmpirioLabs AI allowance or prepaid credits. You can review or disconnect access at any time under **Settings > Connected applications** in the dashboard at https://platform.empiriolabs.ai.
+This plugin contains no local scripts, hooks, or shell commands. When you invoke a tool, Claude sends only that tool's inputs over HTTPS to `https://mcp.empiriolabs.ai/mcp/no-media` with your OAuth token. Read-only catalog, status, job, and usage tools use no credits; model and search tools use your EmpirioLabs AI allowance or prepaid credits. You can review or disconnect access at any time under **Settings > Connected applications** in your EmpirioLabs AI dashboard.
 
 ## Links
 
