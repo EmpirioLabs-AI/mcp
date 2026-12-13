@@ -1,6 +1,6 @@
 ---
 name: recording-transcription
-description: Transcribe recordings, meetings, interviews, lectures, and podcasts into clean text, speaker labels, and SRT or WebVTT subtitles using Deepgram Nova 3 and Whisper through EmpirioLabs AI.
+description: Transcribe recordings, meetings, interviews, lectures, and podcasts into clean text, speaker labels, and SRT or WebVTT subtitles using open-weight Whisper and transcription models through EmpirioLabs AI.
 ---
 
 # Recording Transcription

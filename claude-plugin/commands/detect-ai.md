@@ -1,5 +1,5 @@
 ---
-description: Check whether a text passage was written by AI with the GPTZero AI detector through EmpirioLabs AI.
+description: Check whether a text passage was written by AI with EmpirioLabs AI text detection.
 ---
 
 Run EmpirioLabs AI `detect_ai_text` on the exact text provided by the user without altering it.
