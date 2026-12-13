@@ -1,11 +1,11 @@
 ---
 name: embeddings-and-rerank
-description: Compute dense text embeddings and rerank candidate passages by semantic relevance with EmpirioLabs AI.
+description: Run semantic search, RAG retrieval, dense vector embeddings, and passage reranking through EmpirioLabs AI to sort candidate documents by relevance.
 ---
 
 # Embeddings and Semantic Reranking
 
-Use EmpirioLabs AI `embeddings` and `rerank` tools for semantic retrieval, deduplication, clustering, and passage ranking.
+Use EmpirioLabs AI `embeddings` and `rerank` tools for semantic search, RAG retrieval, deduplication, clustering, and passage ranking.
 
 ## Workflow
 

@@ -1,6 +1,6 @@
 ---
 name: model-catalog
-description: Browse live EmpirioLabs AI models, compare pricing, context windows, and capabilities, and check service status at no cost.
+description: Browse the live EmpirioLabs AI model catalog, compare per-token and per-page pricing, context windows, and endpoints, and check service status at no cost.
 ---
 
 # Live Model Catalog and Pricing

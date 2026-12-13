@@ -1,6 +1,6 @@
 ---
 name: visual-analysis
-description: Analyze pictures, screenshots, charts, and diagrams to extract text, numbers, and structured answers with EmpirioLabs AI.
+description: Analyze pictures, screenshots, charts, receipts, and diagrams with vision models through EmpirioLabs AI to extract text, numbers, and structured answers.
 ---
 
 # Visual Analysis

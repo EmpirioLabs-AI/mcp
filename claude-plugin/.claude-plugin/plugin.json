@@ -1,8 +1,8 @@
 {
   "name": "empiriolabs-ai",
   "displayName": "EmpirioLabs AI",
-  "version": "1.3.2",
-  "description": "Run document OCR and PDF to Markdown, recording transcription, web search and cited research, embeddings and reranking, calibrated decisions, AI text detection and live model catalog discovery from Claude through the EmpirioLabs AI remote MCP server.",
+  "version": "1.3.3",
+  "description": "Run document and PDF OCR to Markdown, recording transcription and subtitles, visual screenshot and chart analysis, web search and cited research, semantic search, embeddings and reranking, calibrated decisions, AI detector and AI text detection and live AI model catalog discovery from Claude through the EmpirioLabs AI remote MCP server.",
   "author": {
     "name": "EmpirioLabs AI",
     "email": "support@empiriolabs.ai",
@@ -19,13 +19,20 @@
   "keywords": [
     "mcp",
     "ocr",
+    "pdf-ocr",
     "pdf-to-markdown",
     "transcription",
+    "transcribe",
+    "subtitles",
+    "visual-analysis",
+    "vision",
     "web-search",
     "research",
+    "semantic-search",
     "embeddings",
     "reranking",
     "decisions",
+    "ai-detector",
     "ai-models"
   ]
 }

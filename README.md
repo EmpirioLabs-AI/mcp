@@ -10,7 +10,7 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server for [Emp
 |---|---|
 | Server URL | `https://mcp.empiriolabs.ai/mcp` (Streamable HTTP) |
 | Authentication | OAuth 2.1 (sign in with your EmpirioLabs account) or an EmpirioLabs API key as a bearer token |
-| Registry name | `ai.empiriolabs/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io), version 1.3.2 |
+| Registry name | `ai.empiriolabs/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io), version 1.3.3 |
 | Documentation | https://docs.empiriolabs.ai/mcp |
 | Support | support@empiriolabs.ai |
 
@@ -23,7 +23,7 @@ Every model and feature EmpirioLabs adds is available here as it launches, at th
 1. Open [EmpirioLabs AI](https://claude.ai/plugins/id/ec9944f8-0709-46a3-905b-edee7221a95d%40anthropic-plugin-directory) in the Claude plugin directory and install it for Claude (web, desktop, mobile), Cowork, or Claude Code (or run `/plugin` in Claude Code and search for `empiriolabs-ai`).
 2. Sign in to EmpirioLabs, review the request, and choose **Allow access**.
 
-For every toolset (including media generation, batch jobs, GPU Cloud, and hosted agents), add `https://mcp.empiriolabs.ai/mcp` directly as a custom connector: open **Settings**, then **Connectors**, choose **Add custom connector**, enter `https://mcp.empiriolabs.ai/mcp` with the OAuth client fields left empty, and click **Connect**.
+For every toolset (including media generation, batch jobs, GPU Cloud, and hosted agents), [add the full EmpirioLabs AI server to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=EmpirioLabs+AI&connectorUrl=https%3A%2F%2Fmcp.empiriolabs.ai%2Fmcp) in one click, or open **Settings**, then **Connectors**, choose **Add custom connector**, and enter `https://mcp.empiriolabs.ai/mcp` with the OAuth client fields left empty.
 
 Claude Code (full server):
 

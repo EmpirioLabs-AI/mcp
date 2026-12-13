@@ -1,11 +1,11 @@
 ---
 name: document-ocr
-description: Extract structured Markdown, tables, and page layout from PDFs and scanned documents with EmpirioLabs AI OCR.
+description: Convert PDFs, scanned documents, receipts, invoices, and tables into structured Markdown with PDF OCR models like LightOnOCR through EmpirioLabs AI.
 ---
 
 # Document OCR
 
-Use the EmpirioLabs AI `read_document` tool to convert PDFs and scanned documents into clean Markdown while preserving headings, tables, and reading order.
+Use the EmpirioLabs AI `read_document` tool to convert PDFs, scanned documents, receipts, and invoices into clean Markdown while preserving headings, tables, and reading order.
 
 ## Workflow
 

@@ -1,6 +1,6 @@
 ---
 name: calibrated-decisions
-description: Run calibrated yes/no, multiple-choice, and score probability decisions on text and documents with EmpirioLabs AI.
+description: Run calibrated probability decisions, yes/no classification, multiple-choice routing, and rubric scoring on text and documents with EmpirioLabs AI.
 ---
 
 # Calibrated Decisions
