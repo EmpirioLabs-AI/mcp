@@ -1,6 +1,6 @@
 ---
 name: document-ocr
-description: Convert PDFs, scanned documents, receipts, invoices, and tables into structured Markdown with open-weight PDF OCR models like LightOnOCR through EmpirioLabs AI.
+description: Convert PDFs, scanned documents, receipts, and invoices with PDF OCR, PDF to text, PDF to Markdown, and PDF table extraction using open-weight LightOnOCR models through EmpirioLabs AI.
 ---
 
 # Document OCR

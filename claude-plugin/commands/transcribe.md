@@ -1,6 +1,6 @@
 ---
-description: Transcribe a recording, meeting, interview, or podcast URL into text, speaker labels, or SRT subtitles with EmpirioLabs AI.
+description: Transcribe audio, meetings, or podcasts with speech to text, speaker diarization, and SRT subtitles using EmpirioLabs AI.
 ---
 
-Transcribe the recording URL the user provides using EmpirioLabs AI `transcribe_audio` (open-weight Whisper or another requested transcription model).
-Include speaker labels or SRT/WebVTT timestamps when requested. If `transcribe_audio` returns a `job_id`, poll `get_job` until done.
+Transcribe the audio recording URL the user provides using EmpirioLabs AI `transcribe_audio` (open-weight Whisper or another requested transcription model).
+Include speaker diarization labels or SRT/WebVTT timestamps when requested. If `transcribe_audio` returns a `job_id`, poll `get_job` until done.

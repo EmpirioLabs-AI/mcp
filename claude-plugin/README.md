@@ -1,6 +1,6 @@
 # EmpirioLabs AI for Claude
 
-Run document and PDF OCR to Markdown for scans and invoices, transcribe meetings and podcasts with recording transcription and SRT subtitles, visual screenshot and chart analysis, live web search, grounded answers and cited web research, semantic search, RAG, embeddings and reranking, calibrated probability decisions, AI detector and AI text detection and live AI model catalog discovery from Claude through the EmpirioLabs AI remote MCP server.
+Run PDF OCR, PDF to text and Markdown with PDF table extraction for scans and invoices, transcribe audio, speech to text and audio to text with speaker diarization and subtitles, image analysis, visual screenshot and chart data extraction, live web search, fact check, grounded answers and cited web research, semantic search, RAG, embeddings and reranking, calibrated probability decisions, AI detector and AI model catalog from Claude through the EmpirioLabs AI remote MCP server.
 
 ## Example prompts
 
@@ -14,21 +14,21 @@ Try any of these prompts right after connecting:
 
 ## Included skills
 
-- **document-ocr**: Convert PDFs, scanned documents, receipts, invoices, and tables into structured Markdown with open-weight PDF OCR models like LightOnOCR through EmpirioLabs AI.
-- **recording-transcription**: Transcribe recordings, meetings, interviews, lectures, and podcasts into clean text, speaker labels, and SRT or WebVTT subtitles using open-weight Whisper and transcription models through EmpirioLabs AI.
-- **visual-analysis**: Analyze pictures, screenshots, charts, receipts, and diagrams with vision models through EmpirioLabs AI to extract text, numbers, and structured answers.
-- **web-research**: Search the live web, get fast grounded answers with source URLs, and run deep cited web research through EmpirioLabs AI.
-- **embeddings-and-rerank**: Run semantic search, RAG retrieval, dense vector embeddings, and passage reranking through EmpirioLabs AI to sort candidate documents by relevance.
+- **document-ocr**: Convert PDFs, scanned documents, receipts, and invoices with PDF OCR, PDF to text, PDF to Markdown, and PDF table extraction using open-weight LightOnOCR models through EmpirioLabs AI.
+- **recording-transcription**: Transcribe audio, meetings, interviews, and podcasts with audio to text, speech to text, speaker diarization, and SRT or WebVTT subtitles using open-weight Whisper through EmpirioLabs AI.
+- **visual-analysis**: Run image analysis and visual analysis on screenshots, charts, receipts, and diagrams for chart data extraction, text reading, and structured answers through EmpirioLabs AI.
+- **web-research**: Search the live web, run fact check verification, get fast grounded answers with source URLs, and run deep cited web research through EmpirioLabs AI.
+- **embeddings-and-rerank**: Run semantic search, RAG retrieval, dense vector embeddings, semantic rerank, and passage reranking through EmpirioLabs AI to sort candidate documents by relevance.
 - **calibrated-decisions**: Run calibrated probability decisions, yes/no classification, multiple-choice routing, and rubric scoring on text and documents with EmpirioLabs AI.
-- **ai-text-detection**: Check whether text was written by AI with EmpirioLabs AI text detection to screen essays, articles, and submissions.
+- **ai-text-detection**: Use the EmpirioLabs AI detector and AI text detection tool to check whether essays, articles, and text submissions were written by AI.
 - **model-catalog**: Browse the live EmpirioLabs AI model catalog, compare per-token and per-page pricing, context windows, and endpoints, and check service status at no cost.
 
 ## Slash commands
 
-- **`/empiriolabs-ai:ocr`**: Convert a PDF, scan, receipt, or invoice URL into clean Markdown with EmpirioLabs AI PDF OCR.
-- **`/empiriolabs-ai:transcribe`**: Transcribe a recording, meeting, interview, or podcast URL into text, speaker labels, or SRT subtitles with EmpirioLabs AI.
-- **`/empiriolabs-ai:analyze-visual`**: Analyze a picture, screenshot, chart, or diagram URL with EmpirioLabs AI vision models.
-- **`/empiriolabs-ai:web-search`**: Search the live web and return a grounded answer with source URLs using EmpirioLabs AI.
+- **`/empiriolabs-ai:ocr`**: Run PDF OCR, PDF to text, and PDF table extraction on a scan, receipt, or invoice URL into Markdown with EmpirioLabs AI.
+- **`/empiriolabs-ai:transcribe`**: Transcribe audio, meetings, or podcasts with speech to text, speaker diarization, and SRT subtitles using EmpirioLabs AI.
+- **`/empiriolabs-ai:analyze-visual`**: Run image analysis and chart data extraction on a screenshot, chart, or diagram URL with EmpirioLabs AI vision models.
+- **`/empiriolabs-ai:web-search`**: Run live web search and fact check with grounded answers and source URLs using EmpirioLabs AI.
 - **`/empiriolabs-ai:rerank`**: Rerank candidate passages by semantic relevance or compute text embeddings with EmpirioLabs AI.
 - **`/empiriolabs-ai:decide`**: Run a calibrated yes/no, multiple-choice, or rubric-scoring probability decision with EmpirioLabs AI.
 - **`/empiriolabs-ai:detect-ai`**: Check whether a text passage was written by AI with EmpirioLabs AI text detection.

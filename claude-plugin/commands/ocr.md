@@ -1,5 +1,5 @@
 ---
-description: Convert a PDF, scan, receipt, or invoice URL into clean Markdown with EmpirioLabs AI PDF OCR.
+description: Run PDF OCR, PDF to text, and PDF table extraction on a scan, receipt, or invoice URL into Markdown with EmpirioLabs AI.
 ---
 
 Extract clean Markdown, tables, and headings from the document the user provides using EmpirioLabs AI `read_document`.

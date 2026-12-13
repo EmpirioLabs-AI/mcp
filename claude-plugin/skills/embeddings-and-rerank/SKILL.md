@@ -1,6 +1,6 @@
 ---
 name: embeddings-and-rerank
-description: Run semantic search, RAG retrieval, dense vector embeddings, and passage reranking through EmpirioLabs AI to sort candidate documents by relevance.
+description: Run semantic search, RAG retrieval, dense vector embeddings, semantic rerank, and passage reranking through EmpirioLabs AI to sort candidate documents by relevance.
 ---
 
 # Embeddings and Semantic Reranking

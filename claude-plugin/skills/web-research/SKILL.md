@@ -1,6 +1,6 @@
 ---
 name: web-research
-description: Search the live web, get fast grounded answers with source URLs, and run deep cited web research through EmpirioLabs AI.
+description: Search the live web, run fact check verification, get fast grounded answers with source URLs, and run deep cited web research through EmpirioLabs AI.
 ---
 
 # Web Search and Cited Research

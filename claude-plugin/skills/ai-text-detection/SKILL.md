@@ -1,6 +1,6 @@
 ---
 name: ai-text-detection
-description: Check whether text was written by AI with EmpirioLabs AI text detection to screen essays, articles, and submissions.
+description: Use the EmpirioLabs AI detector and AI text detection tool to check whether essays, articles, and text submissions were written by AI.
 ---
 
 # AI Text Detection
