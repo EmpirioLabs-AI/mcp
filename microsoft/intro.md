@@ -2,7 +2,7 @@
 
 ## Overview
 
-[EmpirioLabs AI](https://empiriolabs.ai) is one account for 180+ AI models, image, video and speech generation, web search and research with citations, batch jobs, GPU Cloud and hosted agents. This connector brings the EmpirioLabs AI MCP server into Microsoft Copilot Studio and Power Automate over the Model Context Protocol (Streamable HTTP, `x-ms-agentic-protocol: mcp-streamable-1.0`). Agents discover the tools at runtime, so every model and feature EmpirioLabs adds is available as it launches, at the same final prices as the API.
+[EmpirioLabs AI](https://empiriolabs.ai) is one account for the full AI model catalog, including text, image, video and speech generation, web search and research with citations, batch jobs, GPU Cloud and hosted agents. This connector brings the EmpirioLabs AI MCP server into Microsoft Copilot Studio and Power Automate over the Model Context Protocol (Streamable HTTP, `x-ms-agentic-protocol: mcp-streamable-1.0`). Agents discover the tools at runtime, so every model and feature EmpirioLabs adds is available as it launches, at the same final prices as the API.
 
 ## Publisher
 
