@@ -2182,6 +2182,15 @@
           "max_price_hourly": {
             "description": "Total $/hr you accepted for the size you are ordering. The order is refused above it.",
             "type": "number"
+          },
+          "ssh_key_ids": {
+            "description": "The ids of the SSH keys that can connect to every node, from `GET /v1/gpu/ssh-keys`. Omit it, or send null, for every key on your account, including keys you add later. An empty list allows none.",
+            "maxItems": 32,
+            "type": "array",
+            "items": {
+              "format": "uuid",
+              "type": "string"
+            }
           }
         },
         "additionalProperties": false,
@@ -2392,6 +2401,15 @@
             "minimum": 60,
             "maximum": 2592000,
             "type": "integer"
+          },
+          "ssh_key_ids": {
+            "description": "The ids of the SSH keys that can connect to this instance, from `GET /v1/gpu/ssh-keys`. Omit it, or send null, for every key on your account, including keys you add later. An empty list allows none. Change it later with `POST /v1/gpu/instances/{instance_id}/ssh-keys`.",
+            "maxItems": 32,
+            "type": "array",
+            "items": {
+              "format": "uuid",
+              "type": "string"
+            }
           }
         },
         "additionalProperties": false,
@@ -2436,7 +2454,7 @@
     },
     {
       "name": "list_gpu_ssh_keys",
-      "description": "List the SSH public keys on the account. Any of them can connect to the account's running GPU instances.",
+      "description": "List the SSH public keys on the account. Any of them can connect to the account's running GPU instances, except to an instance with its own choice of keys (ssh_key_ids).",
       "inputSchema": {
         "type": "object",
         "properties": {},
@@ -2590,6 +2608,34 @@
         "required": [
           "instance_id",
           "max_runtime_seconds"
+        ]
+      }
+    },
+    {
+      "name": "set_gpu_instance_ssh_keys",
+      "description": "Choose which of the account's SSH keys can connect to one deployed or stopped GPU instance: a list of key ids, an empty list for none, or null for every key on the account. The list replaces the previous choice. New connections follow it at once; connections already open stay open.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "instance_id": {
+            "type": "string",
+            "description": "GPU instance id."
+          },
+          "ssh_key_ids": {
+            "description": "The ids of the SSH keys that can connect, an empty list for none, or null for every key on your account.",
+            "maxItems": 32,
+            "type": "array",
+            "items": {
+              "format": "uuid",
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "instance_id",
+          "ssh_key_ids"
         ]
       }
     },
