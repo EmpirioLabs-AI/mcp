@@ -611,7 +611,7 @@
             "type": "string"
           },
           "verified_portrait_ids": {
-            "description": "Put the account's verified person in the video: up to 9 ids of `active` photos from `GET /v1/account/verified-portraits`, on `seedance-2-6`, `seedance-2-5`, `seedance-2-5-flash`, `seedance-2-0-pro`, `seedance-2-0-fast`, and `seedance-2-0-mini`. The first photo is Image 1 in the prompt, the second Image 2, and so on.",
+            "description": "Put the account's verified person in the video: up to 9 ids of `active` photos from `GET /v1/account/verified-portraits`, on `seedance-2-6`, `seedance-2-6-flash`, `seedance-2-5`, `seedance-2-5-flash`, `seedance-2-0-pro`, `seedance-2-0-fast`, and `seedance-2-0-mini`. The first photo is Image 1 in the prompt, the second Image 2, and so on.",
             "maxItems": 9,
             "type": "array",
             "items": {
