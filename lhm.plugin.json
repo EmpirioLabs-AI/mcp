@@ -1081,12 +1081,16 @@
             "type": "string"
           },
           "voice": {
-            "description": "Voice id available for the chosen model. On models that offer custom voices, `custom` creates one from `voice_audio_url`, and a `voice_id` returned earlier speaks with that voice.",
+            "description": "Voice id available for the chosen model. On models that offer custom voices, `custom` creates one from `voice_audio_url` or, where the model lists it, `voice_description`, and a `voice_id` returned earlier speaks with that voice.",
             "type": "string"
           },
           "voice_audio_url": {
             "description": "With `voice: custom`: an https URL to a recording of clear speech from the one speaker whose voice to clone.",
             "format": "uri",
+            "type": "string"
+          },
+          "voice_description": {
+            "description": "With `voice: custom`, on a model that lists this parameter: a description in English of the voice to design, sent instead of `voice_audio_url`. Name the age, gender, accent, pitch, pace and tone.",
             "type": "string"
           },
           "voice_consent_audio_url": {
@@ -1125,7 +1129,7 @@
         "properties": {
           "model": {
             "type": "string",
-            "description": "TTS model whose voice catalog to return, for example `qwen-audio-3-0-tts`, `inworld-tts-max`, or `gemini-3-8-flash-tts`."
+            "description": "TTS model whose voice catalog to return, for example `qwen-audio-3-0-tts`, `tts-2`, or `gemini-3-8-flash-tts`."
           },
           "type": {
             "enum": [
@@ -1133,15 +1137,15 @@
               "system"
             ],
             "type": "string",
-            "description": "`custom` returns only your custom voices, and `system` only the model's presets. Supported by Qwen Audio 3.0 TTS, Qwen Audio 3.1 TTS and Qwen Audio 3.1 TTS Plus."
+            "description": "`custom` returns only your custom voices, and `system` only the model's presets. Supported by Qwen Audio 3.0 TTS, Qwen Audio 3.1 TTS, Qwen Audio 3.1 TTS Plus, TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini."
           },
           "language": {
             "type": "string",
-            "description": "Filter by language, written as its English name, for example `Spanish`. Gemini 3.8 Flash TTS, Flash-Lite TTS and Inworld TTS also take a two-letter code such as `es` or a locale such as `es-MX`. Qwen Audio 3.0 TTS matches the text case-insensitively as a substring of the language name. Without it,."
+            "description": "Filter by language, written as its English name, for example `Spanish`. Gemini 3.8 Flash TTS, Flash-Lite TTS, TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini also take a two-letter code such as `es` or a locale such as `es-MX`. Qwen Audio 3.0 TTS matches the text case-insensitively as a substring."
           },
           "gender": {
             "type": "string",
-            "description": "Filter by voice gender, for example `female`. Supported by Qwen Audio 3.0 TTS and Gemini 3.8 Flash TTS and Flash-Lite TTS."
+            "description": "Filter by voice gender, for example `female`. Supported by Qwen Audio 3.0 TTS, Gemini 3.8 Flash TTS, Flash-Lite TTS, TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini."
           },
           "tier": {
             "type": "string",
@@ -1149,7 +1153,7 @@
           },
           "q": {
             "type": "string",
-            "description": "Free-text search. Qwen Audio 3.0 TTS searches voice id, name, trait, and use case; Gemini 3.8 Flash TTS and Flash-Lite TTS search id, name, accent, persona, context, and description."
+            "description": "Free-text search. Qwen Audio 3.0 TTS searches voice id, name, trait, and use case; Gemini 3.8 Flash TTS and Flash-Lite TTS search id, name, accent, persona, context, and description; TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini search id, name, locale, description, tags, and categories."
           },
           "pitch": {
             "type": "string",
