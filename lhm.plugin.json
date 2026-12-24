@@ -2352,7 +2352,7 @@
             "type": "string"
           },
           "ports": {
-            "description": "Ports the workload listens on (mode `custom`). The instance is `running` once the first one answers. Send an empty list for a workload without a web service. Its instance is `running` once the container has started, and you connect over SSH.",
+            "description": "Ports the workload listens on (mode `custom`). The instance is `running` once the first one answers. Send an empty list for a workload without a web service. Its instance is `running` once the container has started, and you connect over SSH. With `onstart` and no `ports`, the instance can be `running` before a web service answers.",
             "type": "array",
             "items": {
               "type": "integer"
