@@ -1141,7 +1141,7 @@
           },
           "language": {
             "type": "string",
-            "description": "Filter by language, written as its English name, for example `Spanish`. Gemini 3.8 Flash TTS, Flash-Lite TTS, TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini also take a two-letter code such as `es` or a locale such as `es-MX`."
+            "description": "Filter by language, written as its English name, for example `Spanish`. Gemini 3.8 Flash TTS, Flash-Lite TTS, TTS 2 and TTS 1.5 also take a two-letter code such as `es` or a locale such as `es-MX`. Qwen Audio 3.0 TTS matches the text case-insensitively as a substring of the language name. Without it, every voice is listed."
           },
           "gender": {
             "type": "string",
