@@ -176,7 +176,7 @@
             ]
           },
           "response_format": {
-            "description": "Constrain the output format on models that advertise structured output. Omit it for normal text. Set `{ \"type\": \"json_object\" }` to force a valid JSON object (JSON mode). Set `{ \"type\": \"json_schema\", \"json_schema\": { \"name\": \"...\", \"strict\": true, \"schema\": { ... } } }` to force output that conforms to a JSON Schema. Support is per model: check the `structured_output` field and the \"Structured.",
+            "description": "Constrain the output format on models that advertise structured output. Omit it for normal text. Set `{ \"type\": \"json_object\" }` to force a valid JSON object (JSON mode). Set `{ \"type\": \"json_schema\", \"json_schema\": { \"name\": \"...\", \"strict\": true, \"schema\": { ... } } }` to force output that conforms to a JSON Schema.",
             "type": "object",
             "properties": {
               "type": {
@@ -221,7 +221,7 @@
             "type": "integer"
           },
           "thinking_display": {
-            "description": "How reasoning is returned while thinking is on, on models that advertise this parameter. `full` returns the reasoning in `reasoning_content`. `summarized` returns a summary of it in `reasoning_content` and the complete reasoning, encrypted, in `encrypted_content`. To continue from earlier reasoning, send each assistant message back with its `encrypted_content` unchanged and keep `summarized` on.",
+            "description": "How reasoning is returned while thinking is on, on models that advertise this parameter. `full` returns the reasoning in `reasoning_content`. `summarized` returns a summary of it in `reasoning_content` and the complete reasoning, encrypted, in `encrypted_content`. To continue from earlier reasoning, send each assistant message back with its `encrypted_content` unchanged and keep `summarized` on every turn.",
             "enum": [
               "full",
               "summarized"
@@ -546,7 +546,7 @@
             "type": "string"
           },
           "template": {
-            "description": "Optional template slug. When provided, the template's effect is applied to your `prompt`, the recommended model is chosen if you don't pass one, and default params merge for any key you didn't supply. A model that is not in `template.supported_models` returns `400` `template_model_unsupported`, and a template that runs only on its own model returns `400` `template_model_pinned` for any other.",
+            "description": "Optional template slug. When provided, the template's effect is applied to your `prompt`, the recommended model is chosen if you don't pass one, and default params merge for any key you didn't supply. A model that is not in `template.supported_models` returns `400` `template_model_unsupported`, and a template that runs only on its own model returns `400` `template_model_pinned` for any other model. See `GET /v1/videos/templates`.",
             "type": "string"
           },
           "extend_from": {
@@ -1141,7 +1141,7 @@
           },
           "language": {
             "type": "string",
-            "description": "Filter by language, written as its English name, for example `Spanish`. Gemini 3.8 Flash TTS, Flash-Lite TTS, TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini also take a two-letter code such as `es` or a locale such as `es-MX`. Qwen Audio 3.0 TTS matches the text case-insensitively as a substring."
+            "description": "Filter by language, written as its English name, for example `Spanish`. Gemini 3.8 Flash TTS, Flash-Lite TTS, TTS 2, TTS 2 Flash, TTS 1.5 Max and TTS 1.5 Mini also take a two-letter code such as `es` or a locale such as `es-MX`."
           },
           "gender": {
             "type": "string",
@@ -1607,7 +1607,7 @@
             }
           },
           "agent_profile": {
-            "description": "Capability profile for the task. Manus accepts `standard` (default) for most work, `lite` for quicker, lower-cost tasks, and `max` for the most complex work. `max` also takes a thinking level, `max-medium`, `max-high`, `max-extra` (the level plain `max` runs) or `max-ultra`, the deepest and slowest; a higher level reasons longer and uses more credits. A follow-up sent with `task_id` can switch.",
+            "description": "Capability profile for the task. Manus accepts `standard` (default) for most work, `lite` for quicker, lower-cost tasks, and `max` for the most complex work. `max` also takes a thinking level, `max-medium`, `max-high`, `max-extra` (the level plain `max` runs) or `max-ultra`, the deepest and slowest; a higher level reasons longer and uses more credits. A follow-up sent with `task_id` can switch profiles.",
             "default": "standard",
             "type": "string"
           },
