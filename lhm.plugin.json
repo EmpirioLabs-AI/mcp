@@ -1988,7 +1988,8 @@
             "description": "API path every line of the file calls, for example `/v1/chat/completions`.",
             "enum": [
               "/v1/chat/completions",
-              "/v1/embeddings"
+              "/v1/embeddings",
+              "/v1/audio/speech"
             ],
             "default": "/v1/chat/completions",
             "type": "string"
